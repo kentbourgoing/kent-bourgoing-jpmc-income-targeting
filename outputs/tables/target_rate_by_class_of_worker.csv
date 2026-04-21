@@ -1,0 +1,8 @@
+class_of_worker,n,positive_rate_unweighted,sum_weight,positive_rate_weighted
+Self-employed-incorporated,3264,0.3474,5647919.32,0.3629
+Federal government,2925,0.2041,5053903.68,0.2108
+Self-employed-not incorporated,8442,0.1291,14510015.33,0.133
+State government,4227,0.1147,7165720.68,0.1172
+Local government,7783,0.1088,13747161.54,0.1122
+Private,72021,0.1017,129157705.36,0.1022
+Not in universe,97029,0.0093,165838569.85,0.0097

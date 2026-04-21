@@ -1,0 +1,2 @@
+model,pr_auc_unw,roc_auc_unw,pr_auc_w,roc_auc_w,precision_at_top10pct_rows,recall_at_top10pct_rows,precision_at_top10pct_wpop,recall_at_top10pct_wpop
+hgbt_lr0.05_leaves63_weighted__refit_train_val,0.66967,0.94988,0.67495,0.95101,0.47096,0.74677,0.47732,0.74139

@@ -1,0 +1,29 @@
+column,n_unique,pct_not_in_universe,top_3
+state_of_previous_residence,50,91.985,Not in universe=180562; California=1710; Utah=1061
+country_of_birth_mother,42,0.0,United-States=157355; Mexico=9721; nan=6107
+country_of_birth_self,42,0.0,United-States=173783; Mexico=5759; nan=3389
+country_of_birth_father,42,0.0,United-States=156037; Mexico=9948; nan=6703
+detailed_household_and_family_stat,38,0.0,Householder=53242; Child <18 never marr not in subfamily=47219; Spouse of householder=41670
+major_industry_code,24,0.0,Not in universe or children=97467; Retail trade=17069; Manufacturing-durable goods=9014
+education,17,0.0,High school graduate=48374; Children=44347; Some college but no degree=27809
+major_occupation_code,15,49.654,Not in universe=97467; Adm support including clerical=14836; Professional specialty=13940
+hispanic_origin,10,0.0,All other=168803; Mexican-American=8008; Mexican (Mexicano)=7210
+class_of_worker,9,49.43,Not in universe=97029; Private=72021; Self-employed-not incorporated=8442
+migration_code_change_in_msa,9,0.723,nan=98015; Nonmover=81128; MSA to MSA=10572
+migration_code_move_within_reg,9,0.723,nan=98015; Nonmover=81128; Same county=9779
+detailed_household_summary_in_household,8,0.0,Householder=75461; Child under 18 never married=47318; Spouse of householder=41684
+full_or_part_time_employment_stat,8,0.0,Children or Armed Forces=120632; Full-time schedules=40728; Not in labor force=26726
+migration_code_change_in_reg,8,0.723,nan=98015; Nonmover=81128; Same county=9779
+marital_stat,7,0.0,Married-civilian spouse present=84194; Never married=83296; Divorced=12707
+tax_filer_stat,6,0.0,Nonfiler=71903; Joint both under 65=67367; Single=37409
+reason_for_unemployment,6,96.909,Not in universe=190226; Other job loser=2038; Re-entrant=2018
+region_of_previous_residence,6,91.985,Not in universe=180562; South=4875; West=4068
+citizenship,5,0.0,Native- Born in the United States=173786; Foreign born- Not a citizen of U S=13385; Foreign born- U S citizen by naturalization=5851
+family_members_under_18,5,73.441,Not in universe=144161; Both parents present=36107; Mother only present=12517
+race,5,0.0,White=164380; Black=20206; Asian or Pacific Islander=5821
+fill_inc_questionnaire_for_veteran_s_admin,3,98.989,Not in universe=194310; No=1593; Yes=391
+enroll_in_edu_inst_last_wk,3,93.616,Not in universe=183762; High school=6853; College or university=5679
+member_of_a_labor_union,3,90.289,Not in universe=177232; No=16032; Yes=3030
+live_in_this_house_1_year_ago,3,0.0,Not in universe under 1 year old=99434; Yes=81128; No=15732
+migration_prev_res_in_sunbelt,3,42.053,nan=98015; Not in universe=82547; No=9959
+sex,2,0.0,Female=102400; Male=93894

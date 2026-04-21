@@ -1,0 +1,8 @@
+marital_stat,n,positive_rate_unweighted,sum_weight,positive_rate_weighted
+Married-civilian spouse present,84194,0.114,144353971.14,0.1194
+Divorced,12707,0.0839,23173927.67,0.0807
+Married-spouse absent,1517,0.0633,2648086.68,0.056
+Separated,3459,0.0457,6446938.68,0.0504
+Widowed,10456,0.0316,17539459.35,0.032
+Married-A F spouse present,665,0.0226,1100045.32,0.025
+Never married,83296,0.0134,146930538.31,0.0141

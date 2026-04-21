@@ -1,0 +1,19 @@
+feature,coefficient
+flag__is_topcoded_dividends_from_stocks,6.4702
+skew__capital_gains,4.6332
+skew__capital_losses,2.4717
+cat__education_Doctorate degree(PhD EdD),2.3366
+cat__education_Prof school degree (MD DDS DVM LLB JD),1.8317
+cat__education_Masters degree(MA MS MEng MEd MSW MBA),1.7388
+cat__state_of_previous_residence_Massachusetts,1.4397
+cat__detailed_household_and_family_stat_infrequent_sklearn,1.4333
+flag__has_capital_gains,-23.9786
+flag__has_capital_losses,-16.8433
+flag__has_wage_per_hour,-6.6343
+flag__is_topcoded_capital_gains,-4.8866
+cat__education_Less than 1st grade,-4.4744
+cat__state_of_previous_residence_Louisiana,-4.0689
+cat__state_of_previous_residence_Kansas,-3.795
+cat__family_members_under_18_Mother only present,-2.2107
+cat__class_of_worker_Without pay,-2.1548
+cat__state_of_previous_residence_Maryland,-1.764

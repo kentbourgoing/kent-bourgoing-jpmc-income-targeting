@@ -1,0 +1,18 @@
+education,n,positive_rate_unweighted,sum_weight,positive_rate_weighted
+Prof school degree (MD DDS DVM LLB JD),1793,0.5404,3155198.08,0.5389
+Doctorate degree(PhD EdD),1263,0.5202,2223026.44,0.5263
+Masters degree(MA MS MEng MEd MSW MBA),6540,0.3116,11475183.43,0.316
+Bachelors degree(BA AB BS),19859,0.1971,35729093.16,0.2035
+Associates degree-academic program,4363,0.0944,7923965.51,0.0963
+Associates degree-occup /vocational,5358,0.0771,9186755.06,0.0759
+Some college but no degree,27809,0.0643,50273848.1,0.065
+High school graduate,48374,0.0388,85531150.0,0.0376
+12th grade no diploma,2125,0.016,3759809.64,0.0148
+11th grade,6862,0.0102,12266282.51,0.0103
+7th and 8th grade,7976,0.009,13079981.03,0.0089
+10th grade,7539,0.0082,13237454.46,0.0084
+5th or 6th grade,3277,0.0067,5178876.45,0.0065
+1st 2nd 3rd or 4th grade,1799,0.0072,2937692.92,0.0064
+9th grade,6193,0.0061,10473015.77,0.006
+Less than 1st grade,817,0.0012,1462325.58,0.0008
+Children,44347,0.0,74299309.01,0.0

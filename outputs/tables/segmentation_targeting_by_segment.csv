@@ -1,0 +1,5 @@
+cluster,top10pct_rows,top10pct_weight,share_of_top10pct_w,precision_within_top10pct_w,mean_score_w
+0,0,0.0,0.0,0.0,0.0
+1,12226,21847183.3,0.6384,0.5469,0.1346
+2,854,1507193.2,0.044,0.4986,0.0183
+3,6208,10865196.8,0.3175,0.5352,0.0906

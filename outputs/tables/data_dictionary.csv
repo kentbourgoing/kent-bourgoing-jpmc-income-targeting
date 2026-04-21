@@ -1,0 +1,43 @@
+column,role,dtype,n_unique,n_missing,pct_missing,example_value
+age,numeric,int64,91,0,0.0,73
+class_of_worker,categorical,object,9,0,0.0,Not in universe
+detailed_industry_recode,int_coded_categorical,int64,52,0,0.0,0
+detailed_occupation_recode,int_coded_categorical,int64,47,0,0.0,0
+education,categorical,object,17,0,0.0,High school graduate
+wage_per_hour,numeric,int64,1240,0,0.0,0
+enroll_in_edu_inst_last_wk,categorical,object,3,0,0.0,Not in universe
+marital_stat,categorical,object,7,0,0.0,Widowed
+major_industry_code,categorical,object,24,0,0.0,Not in universe or children
+major_occupation_code,categorical,object,15,0,0.0,Not in universe
+race,categorical,object,5,0,0.0,White
+hispanic_origin,categorical,object,10,0,0.0,All other
+sex,categorical,object,2,0,0.0,Female
+member_of_a_labor_union,categorical,object,3,0,0.0,Not in universe
+reason_for_unemployment,categorical,object,6,0,0.0,Not in universe
+full_or_part_time_employment_stat,categorical,object,8,0,0.0,Not in labor force
+capital_gains,numeric,int64,132,0,0.0,0
+capital_losses,numeric,int64,113,0,0.0,0
+dividends_from_stocks,numeric,int64,1478,0,0.0,0
+tax_filer_stat,categorical,object,6,0,0.0,Nonfiler
+region_of_previous_residence,categorical,object,6,0,0.0,Not in universe
+state_of_previous_residence,categorical,object,50,707,0.36,Not in universe
+detailed_household_and_family_stat,categorical,object,38,0,0.0,Other Rel 18+ ever marr not in subfamily
+detailed_household_summary_in_household,categorical,object,8,0,0.0,Other relative of householder
+instance_weight,weight,float64,99800,0,0.0,1700.09
+migration_code_change_in_msa,categorical,object,9,98015,49.933,MSA to MSA
+migration_code_change_in_reg,categorical,object,8,98015,49.933,Same county
+migration_code_move_within_reg,categorical,object,9,98015,49.933,Same county
+live_in_this_house_1_year_ago,categorical,object,3,0,0.0,Not in universe under 1 year old
+migration_prev_res_in_sunbelt,categorical,object,3,98015,49.933,Yes
+num_persons_worked_for_employer,numeric,int64,7,0,0.0,0
+family_members_under_18,categorical,object,5,0,0.0,Not in universe
+country_of_birth_father,categorical,object,42,6703,3.415,United-States
+country_of_birth_mother,categorical,object,42,6107,3.111,United-States
+country_of_birth_self,categorical,object,42,3389,1.726,United-States
+citizenship,categorical,object,5,0,0.0,Native- Born in the United States
+own_business_or_self_employed,int_coded_categorical,int64,3,0,0.0,0
+fill_inc_questionnaire_for_veteran_s_admin,categorical,object,3,0,0.0,Not in universe
+veterans_benefits,int_coded_categorical,int64,3,0,0.0,2
+weeks_worked_in_year,numeric,int64,53,0,0.0,0
+year,int_coded_categorical,int64,2,0,0.0,95
+income_gt_50k,target,int8,2,0,0.0,0

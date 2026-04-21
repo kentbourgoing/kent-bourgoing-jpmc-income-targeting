@@ -1,0 +1,15 @@
+major_occupation_code,n,positive_rate_unweighted,sum_weight,positive_rate_weighted
+Executive admin and managerial,12495,0.2876,22191168.83,0.2906
+Professional specialty,13940,0.2493,24614433.89,0.2541
+Protective services,1661,0.1559,3179314.14,0.1568
+Sales,11781,0.1294,21209582.98,0.1327
+Technicians and related support,3018,0.1196,5460452.88,0.1199
+Precision production craft & repair,10517,0.0908,18842961.46,0.0889
+Transportation and material moving,4020,0.0644,7265852.05,0.0639
+Farming forestry and fishing,3143,0.0509,5171993.32,0.0435
+Machine operators assmblrs & inspctrs,6377,0.0369,11335178.44,0.0383
+Adm support including clerical,14836,0.0301,26352493.19,0.0303
+Handlers equip cleaners etc,4126,0.0191,7579933.27,0.0179
+Other service,12097,0.0099,20964646.55,0.0101
+Not in universe,97467,0.0093,166644798.36,0.0097
+Private household services,780,0.0026,1311144.0,0.0033
